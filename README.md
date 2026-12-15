@@ -4,7 +4,7 @@
 
 A Dynamo tool for Autodesk Civil 3D that reads a corridor and writes the Brazilian *Nota de Serviço* (construction staking report) as a formatted Excel workbook. Developed by **Filipe Berbert**, a civil engineer working on road design and engineering automation.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [See my road design toolkit](https://github.com/TheVoidDweller/road-geometric-design-tool)
+[Connect on LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [See my road design toolkit](https://github.com/filipeberbert/road-geometric-design-tool)
 
 ![Main window: report settings, corridor section viewer at station 0+100 and the table that maps point codes to report columns](assets/window.png)
 
@@ -117,7 +117,7 @@ These are possible next steps, not commitments:
 
 I am a Brazilian civil engineer with experience in road geometric design and infrastructure projects. I build tools that reduce repetitive engineering tasks, and I am interested in opportunities in road design, digital engineering and automation, including international roles and relocation.
 
-[LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [GitHub](https://github.com/TheVoidDweller)
+[LinkedIn](https://www.linkedin.com/in/filipe-b-6b13359a/) · [GitHub](https://github.com/filipeberbert)
 
 ## Feedback
 
